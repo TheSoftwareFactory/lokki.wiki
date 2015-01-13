@@ -28,4 +28,4 @@ Join #lokki on IRCNet (for example, irc.stealth.net).
 
 # Deployment
 
-[Heroku](http://www.heroku.com/)
+[[Heroku|Heroku]]
