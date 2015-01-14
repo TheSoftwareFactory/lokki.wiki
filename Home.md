@@ -19,6 +19,7 @@ Lokki is an Open Source Project that develops a secure location sharing service.
 * Git checkout, commit, pull request cycle
 * Code review
 * [[Continuous Integration|Continuous Integration]]
+* [Contributing to Open Source](https://guides.github.com/activities/contributing-to-open-source/)
 
 # Communication and Collaboration
 
