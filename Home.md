@@ -30,3 +30,5 @@ Join #lokki on IRCNet (for example, irc.stealth.net).
 # Deployment
 
 [[Heroku|Heroku]]
+
+[GitHub Releases (Android)](https://github.com/TheSoftwareFactory/lokki-android/releases)
