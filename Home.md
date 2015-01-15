@@ -8,7 +8,7 @@ Lokki is an Open Source Project that develops a secure location sharing service.
 
 [lokki-android](https://github.com/TheSoftwareFactory/lokki-android) -- This contains the Android client code as well as developer documentation and issues related to the Android client.
 
-[lokki-server](https://github.com/TheSoftwareFactory/lokki-server) -- This contains the Node.js server code as well as developer documentation and issues relatd to the backend.
+[lokki-server](https://github.com/TheSoftwareFactory/lokki-server) -- This contains the Node.js server code as well as developer documentation and issues related to the backend.
 
 [lokki-ios](https://github.com/TheSoftwareFactory/lokki-ios) -- This contains the iOS client code as well as developer documentation and issues related to the iOS client. We probably won't be touching this much.
 
